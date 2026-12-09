@@ -98,4 +98,4 @@ mvnw.cmd -DskipTests -Dskip.frontend=true package
 java -jar target/collab-report-backend-1.0.0.jar
 ```
 
-浏览器访问 `http://localhost:8090` 即可看到完整系统（前后端一体）。
+浏览器访问 `http://localhost:8080` 即可看到完整系统（前后端一体）。

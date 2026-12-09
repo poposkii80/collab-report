@@ -30,5 +30,5 @@ VOLUME /app/data
 ENV JAVA_OPTS="-Xmx512m"
 ENV SPRING_PROFILES_ACTIVE=prod
 
-EXPOSE 8090
+EXPOSE 8080
 ENTRYPOINT ["sh", "-c", "java $JAVA_OPTS -jar app.jar"]

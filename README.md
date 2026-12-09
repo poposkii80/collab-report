@@ -51,7 +51,7 @@ mvnw.cmd spring-boot:run
 ./mvnw spring-boot:run
 ```
 
-后端启动后监听 `http://localhost:8090`，接口前缀 `/api`。
+后端启动后监听 `http://localhost:8080`，接口前缀 `/api`。
 
 ### 2. 启动前端
 
@@ -63,7 +63,7 @@ npm install
 npm run dev
 ```
 
-前端启动后访问 `http://localhost:5173`（已配置代理转发 `/api` 到后端 8090）。
+前端启动后访问 `http://localhost:5173`（已配置代理转发 `/api` 到后端 8080）。
 
 ## 默认账号
 
@@ -120,4 +120,4 @@ npm run dev
   mvnw.cmd -DskipTests -Dskip.frontend=true package
   java -jar target/collab-report-backend-1.0.0.jar
   ```
-  浏览器访问 `http://localhost:8090`。
+  浏览器访问 `http://localhost:8080`。
