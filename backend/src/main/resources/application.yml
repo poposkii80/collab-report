@@ -1,0 +1,41 @@
+server:
+  port: 8090
+
+spring:
+  datasource:
+    url: jdbc:h2:file:${user.dir}/data/collab-report;MODE=MySQL;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+
+# 自定义配置
+app:
+  jwt:
+    # 生产环境务必修改为随机长字符串
+    secret: collab-report-secret-key-please-change-in-production-2026
+    expire-hours: 24
+  storage:
+    # 上传与生成的 excel 文件存放目录（绝对路径，避免相对路径被解析到 Tomcat 临时目录）
+    dir: ${user.dir}/data/files
+
+logging:
+  level:
+    com.collab: info

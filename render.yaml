@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: collab-report
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: prod
+      - key: JAVA_OPTS
+        value: -Xmx512m
+      - key: DB_PATH
+        value: /app/data/collab-report
+      - key: STORAGE_DIR
+        value: /app/data/files
+      - key: JWT_SECRET
+        # 部署时请在 Render 控制台手动生成一个随机长字符串，替换下面占位值
+        generateValue: true
+    disk:
+      name: collab-data
+      mountPath: /app/data
+      sizeGB: 1

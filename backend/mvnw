@@ -1,0 +1,15 @@
+#!/bin/sh
+# Maven Wrapper startup script (POSIX sh)
+# 简化版：直接调用已下载的 wrapper jar
+
+BASEDIR=$(dirname "$0")
+WRAPPER_JAR="$BASEDIR/.mvn/wrapper/maven-wrapper.jar"
+
+if [ ! -f "$WRAPPER_JAR" ]; then
+  echo "maven-wrapper.jar 不存在，请先运行 mvnw"
+  exit 1
+fi
+
+exec java -classpath "$WRAPPER_JAR" \
+  "-Dmaven.multiModuleProjectDirectory=$BASEDIR" \
+  org.apache.maven.wrapper.MavenWrapperMain "$@"

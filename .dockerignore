@@ -1,0 +1,8 @@
+**/node_modules
+**/target
+**/dist
+**/.git
+**/data
+**/*.log
+**/.mvn/wrapper/maven-wrapper.jar
+frontend/.vite

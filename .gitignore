@@ -1,0 +1,17 @@
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+*.class
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 运行时数据
+data/
+*.log
